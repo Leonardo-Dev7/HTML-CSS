@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabor em Foco - Culinária</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f7f3; 
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #4a7c59; 
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: 5px solid #e0a96d; 
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            font-family: 'Georgia', serif;
+        }
+        nav {
+            background-color: #333;
+            padding: 10px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav a {
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            background-color: #e0a96d;
+            color: #333;
+        }
+
+        main {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        section {
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #eee;
+        }
+        h2 {
+            color: #4a7c59;
+            font-family: 'Georgia', serif;
+            font-size: 2em;
+            border-bottom: 2px solid #e0a96d;
+            padding-bottom: 5px;
+        }
+        h3 {
+            color: #333;
+            font-family: 'Georgia', serif;
+            font-size: 1.5em;
+        }
+
+        p {
+            font-size: 1.1em;
+        }
+        strong {
+            color: #d9534f; 
+        }
+        em {
+            font-style: italic;
+            color: #555;
+        }
+        u {
+            text-decoration-color: #e0a96d;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #f4f4f4;
+            color: #333;
+            font-weight: bold;
+        }
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .gallery-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+        }
+        .image-gallery img {
+            width: calc(25% - 10px); 
+            min-width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .image-gallery img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+        
+        .video-gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 20px;
+        }
+        .video-wrapper {
+            flex-basis: 48%; 
+            min-width: 300px;
+        }
+        .video-wrapper iframe {
+            width: 100%;
+            height: 315px;
+            border: 0;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        form {
+            background-color: #fdfdfd;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 20px;
+        }
+        form div {
+            margin-bottom: 15px;
+        }
+        form label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+            color: #555;
+        }
+        input[type="text"],
+        input[type="email"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box; 
+        }
+        textarea {
+            height: 120px;
+            resize: vertical;
+        }
+        button {
+            background-color: #d9534f;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #c9302c;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: #aaa;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Sabor em Foco</h1>
+        <p>Sua dose diária de inspiração culinária</p>
+    </header>
+
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#videos">Vídeos</a>
+        <a href="#tabelas">Informações Úteis</a>
+        <a href="#formularios">Participe</a>
+    </nav>
+
+    <main>
+        <section id="sobre">
+            <h2>Bem-vindo ao Sabor em Foco</h2>
+            <p>Este é o seu novo canto favorito na internet para tudo sobre <strong>gastronomia</strong>. Aqui, acreditamos que cozinhar é mais do que apenas seguir receitas; é uma forma de <u>expressão</u>, uma maneira de cuidar de quem amamos e uma aventura deliciosa.</p>
+            <p>Nossa missão é simples: <em>inspirar você a entrar na cozinha</em>. Seja você um mestre-cuca experiente ou alguém que está prestes a queimar a primeira panela (não se preocupe, já estivemos lá!), temos algo para você. Exploramos desde a <strong>receita de família</strong> mais aconchegante até técnicas da <u>alta gastronomia</u>.</p>
+            <p>Prepare o avental, afie a faca e vamos cozinhar!</p>
+        </section>
+
+        <section id="galeria">
+            <h2>Galeria de Pratos</h2>
+            <div class="gallery-container image-gallery">
+                <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Tigela com vegetais frescos">
+                <img src="https://images.pexels.com/photos/1099680/pexels-photo-1099680.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Salada de Frutas">
+                <img src="https://images.pexels.com/photos/2232433/pexels-photo-2232433.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Frango Caseiro ao Alho"> 
+                <img src="https://images.pexels.com/photos/1639557/pexels-photo-1639557.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Hambúrger gourmet">
+                <img src="https://images.pexels.com/photos/5175533/pexels-photo-5175533.jpeg" alt="Sopa Verde">
+                <img src="https://images.pexels.com/photos/33428055/pexels-photo-33428055.jpeg" alt="Macarronada">
+                <img src="https://images.pexels.com/photos/262959/pexels-photo-262959.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Frango grelhado com vegetais assados"> 
+                <img src="https://images.pexels.com/photos/3724/food-morning-breakfast-orange-juice.jpg" alt="Croissant"> 
+                <img src="https://images.pexels.com/photos/357756/pexels-photo-357756.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Sushi e sashimi">
+                <img src="https://images.pexels.com/photos/376464/pexels-photo-376464.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Panquecas americanas com frutas e xarope">
+                <img src="https://images.pexels.com/photos/15455310/pexels-photo-15455310.jpeg" alt="Tiramisu em taça">
+                <img src="https://images.pexels.com/photos/4187557/pexels-photo-4187557.jpeg" alt="Cookies de Chocolate"> 
+                <img src="https://images.pexels.com/photos/1854652/pexels-photo-1854652.jpeg" alt="Bolo de Chocolate Recheado"> 
+                <img src="https://images.pexels.com/photos/9285201/pexels-photo-9285201.jpeg" alt="Brigadeiro"> 
+            </div>
+        </section>
+        
+        <section id="videos">
+            <h2>Receitas em Vídeo</h2>
+            <div class="gallery-container video-gallery">
+                
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/rVyJpHJoJIY" title="Receita de Pão Caseiro" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/KtXcCHw7bj4?si=YbSP24f29XAjBD71" title="Como fazer Macarrão Carbonara" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/QFMxJWh3mqE?si=mwwWiRCJ6yPaicfs" title="Bolo de Chocolate Fácil" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/rh-SlxmZdzQ?si=R3QY4baOcNpR1oCr " title="Brigadeiro Perfeito" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/_w89YmCV0gU?si=f7j-Hsy5a3gvuGcw" title="Receita de Feijoada" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+        </section>
+
+        <section id="tabelas">
+            <h2>Informações Úteis para a Cozinha</h2>
+
+            <h3>Conversão de Medidas (Líquidos)</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Xícara (chá)</th>
+                        <th>Mililitros (ml)</th>
+                        <th>Colher de Sopa</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1 xícara</td>
+                        <td>240 ml</td>
+                        <td>16 colheres</td>
+                    </tr>
+                    <tr>
+                        <td>1/2 xícara</td>
+                        <td>120 ml</td>
+                        <td>8 colheres</td>
+                    </tr>
+                    <tr>
+                        <td>1/4 xícara</td>
+                        <td>60 ml</td>
+                        <td>4 colheres</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>Conversão de Medidas (Secos)</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Ingrediente</th>
+                        <th>1 Xícara (chá)</th>
+                        <th>1 Colher (sopa)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Farinha de Trigo</td>
+                        <td>120 g</td>
+                        <td>7,5 g</td>
+                    </tr>
+                    <tr>
+                        <td>Açúcar Refinado</td>
+                        <td>200 g</td>
+                        <td>12,5 g</td>
+                    </tr>
+                    <tr>
+                        <td>Chocolate em Pó</td>
+                        <td>90 g</td>
+                        <td>6 g</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>Tempo de Cozimento de Ovos</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Resultado</th>
+                        <th>Tempo (após ferver)</th>
+                        <th>Descrição</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Gema Líquida</td>
+                        <td>4-5 minutos</td>
+                        <td>Clara cozida, gema bem mole.</td>
+                    </tr>
+                    <tr>
+                        <td>Gema Cremosa ("Mollet")</td>
+                        <td>6-7 minutos</td>
+                        <td>Clara cozida, gema cremosa.</td>
+                    </tr>
+                    <tr>
+                        <td>Gema Dura</td>
+                        <td>10-12 minutos</td>
+                        <td>Clara e gema totalmente cozidas.</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>Nossos Próximos Workshops</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Data</th>
+                        <th>Tema</th>
+                        <th>Chef Convidado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>15 de Dezembro</td>
+                        <td>Massas Frescas Artesanais</td>
+                        <td>Chef Ana Silva</td>
+                    </tr>
+                    <tr>
+                        <td>22 de Dezembro</td>
+                        <td>Sobremesas de Natal</td>
+                        <td>Chef Bruno Martins</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>Tabela Nutricional (Exemplo)</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Alimento (100g)</th>
+                        <th>Calorias (kcal)</th>
+                        <th>Proteínas (g)</th>
+                        <th>Carboidratos (g)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Peito de Frango Grelhado</td>
+                        <td>165</td>
+                        <td>31 g</td>
+                        <td>0 g</td>
+                    </tr>
+                    <tr>
+                        <td>Arroz Branco Cozido</td>
+                        <td>130</td>
+                        <td>2.7 g</td>
+                        <td>28 g</td>
+                    </tr>
+                    <tr>
+                        <td>Abacate</td>
+                        <td>160</td>
+                        <td>2 g</td>
+                        <td>9 g</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="formularios">
+            <h2>Participe da Nossa Comunidade</h2>
+
+            <h3>Envie sua Receita</h3>
+            <form id="form-receita">
+                <div>
+                    <label for="nome-receita">Seu Nome:</label>
+                    <input type="text" id="nome-receita" name="nome">
+                </div>
+                <div>
+                    <label for="email-receita">Seu E-mail:</label>
+                    <input type="email" id="email-receita" name="email">
+                </div>
+                <div>
+                    <label for="titulo-receita">Título da Receita:</label>
+                    <input type="text" id="titulo-receita" name="titulo">
+                </div>
+                <div>
+                    <label for="ingredientes">Ingredientes:</label>
+                    <textarea id="ingredientes" name="ingredientes" rows="5"></textarea>
+                </div>
+                <div>
+                    <label for="preparo">Modo de Preparo:</label>
+                    <textarea id="preparo" name="preparo" rows="5"></textarea>
+                </div>
+                <button type="submit">Enviar Receita</button>
+            </form>
+
+            <h3>Fale Conosco</h3>
+            <form id="form-contato">
+                <div>
+                    <label for="nome-contato">Nome:</label>
+                    <input type="text" id="nome-contato" name="nome" required>
+                </div>
+                <div>
+                    <label for="email-contato">E-mail:</label>
+                    <input type="email" id="email-contato" name="email" required>
+                </div>
+                <div>
+                    <label for="assunto">Assunto:</label>
+                    <input type="text" id="assunto" name="assunto">
+                </div>
+                <div>
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" required></textarea>
+                </div>
+                <button type="submit">Enviar Mensagem</button>
+            </form>
+
+            <h3>Assine nossa Newsletter</h3>
+            <form id="form-newsletter">
+                <p>Receba as melhores receitas da semana direto no seu e-mail!</p>
+                <div>
+                    <label for="email-newsletter">Seu melhor E-mail:</label>
+                    <input type="email" id="email-newsletter" name="email" required>
+                </div>
+                <button type="submit">Assinar</button>
+            </form>
+
+            <h3>Inscrição no Workshop</h3>
+            <form id="form-workshop">
+                <p>Garanta sua vaga em nossos workshops (veja datas na Tabela 4).</p>
+                <div>
+                    <label for="nome-workshop">Nome Completo:</label>
+                    <input type="text" id="nome-workshop" name="nome" required>
+                </div>
+                <div>
+                    <label for="email-workshop">E-mail:</label>
+                    <input type="email" id="email-workshop" name="email" required>
+                </div>
+                <div>
+                    <label for="workshop-select">Qual workshop deseja participar?</label>
+                    <select id="workshop-select" name="workshop">
+                        <option value="">-- Selecione o workshop --</option>
+                        <option value="massas">Massas Frescas Artesanais</option>
+                        <option value="natal">Sobremesas de Natal</option>
+                    </select>
+                </div>
+                <button type="submit">Confirmar Inscrição</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Sabor em Foco - Todos os direitos reservados.</p>
+        <p>Uma página de exemplo criada com HTML e CSS.</p>
+    </footer>
+
+</body>
+</html>
+

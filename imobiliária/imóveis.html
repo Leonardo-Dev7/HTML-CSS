@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protótipo - Imobiliária</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#inicio" class="logo">Imóbilis</a>
+                
+                <div class="nav-links">
+                    <a href="#imoveis" class="nav-link">Comprar</a>
+                    <a href="#imoveis" class="nav-link">Alugar</a>
+                    <a href="#contato" class="nav-link">Sobre Nós</a>
+                    <a href="#contato" class="btn-primary">Contato</a>
+                </div>
+
+                <button class="mobile-menu-btn" style="background:none; border:none; cursor:pointer;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="#374151">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero" id="inicio">
+            <div class="container">
+                <h1 class="hero-title">Encontre o imóvel dos seus sonhos</h1>
+                <p class="hero-subtitle">A melhor plataforma para comprar ou alugar os melhores imóveis da região.</p>
+
+                <form class="search-form">
+                    <div class="form-group" style="grid-column: span 1; @media(min-width:768px){ grid-column: span 2; }">
+                        <label for="local">Localização</label>
+                        <input type="text" id="local" placeholder="Digite o bairro ou cidade" class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label for="tipo">Tipo de Imóvel</label>
+                        <select id="tipo" class="form-control" style="background-color: white;">
+                            <option>Casa</option>
+                            <option>Apartamento</option>
+                        </select>
+                    </div>
+                    <div class="search-btn-container">
+                        <button type="submit" class="btn-search">
+                            Buscar Imóveis
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <section class="featured" id="imoveis">
+            <div class="container">
+                <h2 class="section-title">Imóveis em Destaque</h2>
+                
+                <div class="grid-cards">
+                    
+                    <div class="card">
+                        <div class="card-image-wrapper">
+                            <img src="https://imgbr.imovelwebcdn.com/avisos/2/30/20/03/39/35/360x266/5608914026.jpg?isFirstImage=true" alt="Venda 1" class="card-img">
+                            <span class="badge badge-sale">Venda</span>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Casa de Alto Padrão em Condomínio</h3>
+                            <p class="card-address">Rua Francisco Zuneda, 297 - Curitiba - PR</p>
+                            <p class="card-price">R$ 650.000,00</p>
+                            <div class="card-features">
+                                <span><i class="fas fa-bed"></i> 3 Quartos</span>
+                                <span><i class="fas fa-bath"></i> 4 Banheiros</span>
+                                <span><i class="fas fa-car"></i> 4 Vagas</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-image-wrapper">
+                            <img src="https://www.quintoandar.com.br/img/640x640/original895176980-856.3722755363689QA2.jpg" alt="Venda 2" class="card-img">
+                            <span class="badge badge-sale">Venda</span>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Sobrado em Vila Fechada</h3>
+                            <p class="card-address">Rua Nilo Luís Mazzei, 789 - São Paulo - SP</p>
+                            <p class="card-price">R$ 599.000,00</p>
+                            <div class="card-features">
+                                <span><i class="fas fa-bed"></i> 2 Quartos</span>
+                                <span><i class="fas fa-bath"></i> 2 Banheiros</span>
+                                <span><i class="fas fa-car"></i> 2 Vagas</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Venda 3" class="card-img">
+                            <span class="badge badge-sale">Venda</span>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Cobertura Duplex Moderna</h3>
+                            <p class="card-address">Av. Atlântica, 100 - Rio de Janeiro - RJ</p>
+                            <p class="card-price">R$ 1.250.000,00</p>
+                            <div class="card-features">
+                                <span><i class="fas fa-bed"></i> 4 Quartos</span>
+                                <span><i class="fas fa-bath"></i> 5 Banheiros</span>
+                                <span><i class="fas fa-car"></i> 3 Vagas</span>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="card">
+                        <div class="card-image-wrapper">
+                            <img src="https://resizedimgs.vivareal.com/img/vr-listing/b1a860f4489d54335608b9200ae5bde8/apartamento-com-4-quartos-para-venda-ou-aluguel-240m-no-consolacao-sao-paulo.webp?action=fit-in&dimension=870x707" alt="Aluguel 1" class="card-img">
+                            <span class="badge badge-rent">Aluguel</span>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Apartamento com Vista no Centro</h3>
+                            <p class="card-address">Av. Angélica, 2395 - São Paulo - SP</p>
+                            <p class="card-price">R$ 8.000,00 /mês</p>
+                            <div class="card-features">
+                                <span><i class="fas fa-bed"></i> 4 Quartos</span>
+                                <span><i class="fas fa-bath"></i> 4 Banheiros</span>
+                                <span><i class="fas fa-car"></i> 2 Vagas</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Aluguel 2" class="card-img">
+                            <span class="badge badge-rent">Aluguel</span>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Studio Mobiliado Jardins</h3>
+                            <p class="card-address">Rua Oscar Freire, 100 - São Paulo - SP</p>
+                            <p class="card-price">R$ 3.500,00 /mês</p>
+                            <div class="card-features">
+                                <span><i class="fas fa-bed"></i> 1 Quarto</span>
+                                <span><i class="fas fa-bath"></i> 1 Banheiro</span>
+                                <span><i class="fas fa-car"></i> 1 Vaga</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Aluguel 3" class="card-img">
+                            <span class="badge badge-rent">Aluguel</span>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Loft Duplex no Brooklin</h3>
+                            <p class="card-address">Rua Arizona, 1300 - Brooklin - São Paulo - SP</p>
+                            <p class="card-price">R$ 4.500,00 /mês</p>
+                            <div class="card-features">
+                                <span><i class="fas fa-bed"></i> 1 Quarto</span>
+                                <span><i class="fas fa-bath"></i> 2 Banheiros</span>
+                                <span><i class="fas fa-car"></i> 1 Vaga</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="contato">
+        <div class="footer-grid">
+            <div>
+                <h4 class="footer-title">Imóbilis</h4>
+                <p style="font-size: 0.875rem;">Conectando você ao seu próximo lar. CRECI 12345-J.</p>
+            </div>
+            
+            <div>
+                <h4 class="footer-title">Navegação</h4>
+                <ul class="footer-links" style="font-size: 0.875rem;">
+                    <li><a href="#imoveis">Comprar</a></li>
+                    <li><a href="#imoveis">Alugar</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="footer-title">Empresa</h4>
+                <ul class="footer-links" style="font-size: 0.875rem;">
+                    <li><a href="#contato">Sobre Nós</a></li>
+                    <li><a href="#">Carreiras</a></li>
+                    <li><a href="#">Imprensa</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="footer-title">Contato</h4>
+                <p style="font-size: 0.875rem; margin-bottom: 0.5rem;">Av. Paulista, 1000<br>São Paulo, SP</p>
+                <p style="font-size: 0.875rem; margin-bottom: 0.5rem;">(11) 99999-8888</p>
+                <p style="font-size: 0.875rem;">contato@imobilis.com.br</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Imóbilis Soluções Imobiliárias.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

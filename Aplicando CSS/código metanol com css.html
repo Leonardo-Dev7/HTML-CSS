@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício de HTML "Metanol"</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 10px;
+        }
+        header {
+            background-color: #86b1e2;
+            color: white;
+            padding: 10px;
+            text-align: center;
+        }
+        h1, h2, h3 {
+            background-color: #86b1e2;
+            color: white;
+            padding: 5px; 
+        }
+        section {
+            margin-bottom: 20px;
+            padding: 10px;
+            border: 1px solid #ddd;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 5px;
+        }
+        th {
+            background-color: #86b1e2;
+            color: white;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            margin: 5px;
+        }
+        .image-gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center; 
+        }
+        .image-gallery img {
+            width: 30%; 
+            margin: 5px;
+            border: 1px solid #ccc; 
+        }
+        .video-container {
+            margin-bottom: 15px;
+        }
+        
+        .video-container iframe {
+            max-width: 100%;
+            border: 0;
+        }
+
+        form {
+            border: 1px solid #ddd;
+            padding: 10px;
+            margin-bottom: 15px;
+        }
+        input, textarea, select {
+            width: 100%;
+            padding: 5px;
+            margin-bottom: 10px;
+            box-sizing: border-box; 
+        }
+        button {
+            background-color: #86b1e2;
+            color: white;
+            border: none;
+            padding: 10px 15px; 
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1></h1>
+        <p><em>ADULTERAÇÃO DE BEBIDAS ALCOÓLICAS COM METANOL</em></p>
+    </header>
+
+    <section id="introducao">
+        <h2>Qual o problema da adulteração de bebidas?</h2>
+        <p>O real problema da <strong>adulteração de bebidas alcoólicas</strong> é que representa um grave problema na saúde pública, podendo causar danos neurológicos como cegueira e morte, especialmente devido à presença de substâncias tóxicas como o metanol. Além dos riscos à saúde, a falsificação gera enormes perdas financeiras para o mercado e está ligada a atividades criminosas, como falsificação e contrabando. Diferente do etanol (álcool), que é o tipo de álcool encontrado em bebidas alcoólicas legais, o metanol é extremamente tóxico mesmo em pequenas quantidades. Infelizmente, por ser mais barato que o etanol, é frequentemente utilizado por produtores ilegais para adulterar bebidas alcoólicas.</p>
+        
+    </section>
+
+    <section id="diferenca">
+        <h2>Diferenças entre Etanol e Metanol</h2>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Característica</th>
+                    <th>Etanol (Álcool Etílico)</th>
+                    <th>Metanol (Álcool Metílico)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Fórmula Química</td>
+                    <td>C₂H₅OH (2 átomos de carbono)</td>
+                    <td>CH₃OH (1 átomo de carbono)</td>
+                </tr>
+                <tr>
+                    <td>Uso Legal</td>
+                    <td>Bebidas alcoólicas, combustível, antissépticos.</td>
+                    <td>Solvente industrial, fabricação de tintas, plásticos, anticongelante, formaldeído.</td>
+                </tr>
+                <tr>
+                    <td>Toxicidade</td>
+                    <td>Tóxico em excesso, mas é o álcool consumido em bebidas.</td>
+                    <td>Extremamente tóxico. Um veneno mortal.</td>
+                </tr>
+                <tr>
+                    <td>Metabolização</td>
+                    <td>Transformado em ácido acético, depois em água e gás carbônico.</td>
+                    <td>Transformado em ácido fórmico, que é altamente tóxico.</td>
+                </tr>
+                <tr>
+                    <td>Efeitos da Intoxicação</td>
+                    <td>Ressaca, coma, morte por overdose.</td>
+                    <td>Cegueira permanente, acidose metabólica grave, falência de órgãos e morte.</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="sintomas">
+        <h2>Sintomas de Intoxicação por Metanol</h2>
+        
+        <p>Os sintomas de intoxicação por metanol geralmente aparecem entre <strong>6 a 24 horas</strong> após a ingestão e incluem:</p>
+        
+        <ul>
+            <li><strong>Fase inicial:</strong> Náusea, vômito, dor abdominal, dor de cabeça</li>
+            <li><strong>Fase intermediária:</strong> Visão embaçada, visão dupla, sensibilidade à luz</li>
+            <li><strong>Fase avançada:</strong> Cegueira, convulsões, coma, insuficiência renal e até mesmo a morte.</li>
+        </ul>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Fase</th>
+                    <th>Tempo após ingestão</th>
+                    <th>Sintomas</th>
+                    <th>Tratamento recomendado</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Inicial</td>
+                    <td>1-12 horas</td>
+                    <td>Embriaguez, náusea, vômito</td>
+                    <td>Buscar atendimento médico imediato</td>
+                </tr>
+                <tr>
+                    <td>Latência</td>
+                    <td>12-24 horas</td>
+                    <td>Período assintomático</td>
+                    <td>Monitoramento médico</td>
+                </tr>
+                <tr>
+                    <td>Intermediária</td>
+                    <td>24-36 horas</td>
+                    <td>Problemas visuais, acidose metabólica</td>
+                    <td>Hemodiálise, etanol ou fomepizol</td>
+                </tr>
+                <tr>
+                    <td>Avançada</td>
+                    <td>>36 horas</td>
+                    <td>Cegueira, falência de órgãos</td>
+                    <td>Tratamento intensivo, suporte vital</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="casos">
+        <h2>Casos Notáveis ao Redor do Mundo</h2>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>País</th>
+                    <th>Ano</th>
+                    <th>Número de Vítimas</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Índia</td>
+                    <td>2019, 2020, 2022</td>
+                    <td>Mais de 300 mortes</td>
+                </tr>
+                <tr>
+                    <td>Rússia</td>
+                    <td>2021, 2022, 2023</td>
+                    <td>Centenas de mortes</td>
+                </tr>
+                <tr>
+                    <td>Irã</td>
+                    <td>2020</td>
+                    <td>~800 mortes</td>
+                </tr>
+                <tr>
+                    <td>Indonésia</td>
+                    <td>2018</td>
+                    <td>90 mortes</td>
+                </tr>
+                <tr>
+                    <td>México</td>
+                    <td>2020</td>
+                    <td>121 mortes</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="prevencao">
+        <h2>Prevenção e Identificação</h2>
+        
+        <p>Existem algumas formas de reduzir o risco de consumir bebidas adulteradas com metanol:</p>
+        
+        <ul>
+            <li><strong>Compre bebidas de fontes confiáveis</strong> - Evite bebidas muito baratas ou de origem desconhecida</li>
+            <li><strong>Verifique a embalagem</strong> - Procure por selos fiscais e sinais de adulteração na embalagem</li>
+            <li><strong>Observe o odor e aparência</strong> - Bebidas com cheiro forte de solvente podem conter metanol</li>
+            <li><strong>Esteja atento em viagens</strong> - Em alguns países, o risco de bebidas adulteradas é maior</li>
+        </ul>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Método de Detecção</th>
+                    <th>Descrição</th>
+                    <th>Confiabilidade</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Teste de chama</td>
+                    <td>Metanol queima com chama quase invisível</td>
+                    <td>Baixa - Perigoso e impreciso</td>
+                </tr>
+                <tr>
+                    <td>Kits de teste químico</td>
+                    <td>Reagentes que mudam de cor na presença de metanol</td>
+                    <td>Média - Depende da qualidade do kit</td>
+                </tr>
+                <tr>
+                    <td>Análise laboratorial</td>
+                    <td>Cromatografia e espectrometria</td>
+                    <td>Alta - Padrão ouro para detecção</td>
+                </tr>
+                <tr>
+                    <td>Dispositivos portáteis</td>
+                    <td>Sensores eletrônicos específicos</td>
+                    <td>Média-alta - Tecnologia em desenvolvimento</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="tratamento">
+        <h2>Tratamento da Intoxicação por Metanol</h2>
+        
+        <p>O tratamento da intoxicação por metanol é uma <strong>emergência médica</strong> e deve ser iniciado o mais rápido possível. As principais abordagens incluem:</p>
+        
+        <ol>
+            <li><strong>Administração de etanol ou fomepizol</strong> - Competem com o metanol pela enzima álcool desidrogenase</li>
+            <li><strong>Hemodiálise</strong> - Remove o metanol e seus metabólitos tóxicos do sangue</li>
+            <li><strong>Bicarbonato de sódio</strong> - Corrige a acidose metabólica</li>
+            <li><strong>Ácido fólico</strong> - Ajuda a metabolizar o formato</li>
+            <li><strong>Tratamento de suporte</strong> - Manejo de complicações específicas</li>
+        </ol>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Medicamento</th>
+                    <th>Mecanismo de Ação</th>
+                    <th>Dosagem Típica</th>
+                    <th>Observações</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Etanol</td>
+                    <td>Compete com metanol pela enzima ADH</td>
+                    <td>Loading: 10ml/kg (etanol 10%); Manutenção: 1-2ml/kg/h</td>
+                    <td>Requer monitoramento constante</td>
+                </tr>
+                <tr>
+                    <td>Fomepizol</td>
+                    <td>Inibe a enzima ADH</td>
+                    <td>15mg/kg seguido por 10mg/kg a cada 12h</td>
+                    <td>Mais caro, mas mais seguro que etanol</td>
+                </tr>
+                <tr>
+                    <td>Bicarbonato de sódio</td>
+                    <td>Corrige acidose metabólica</td>
+                    <td>Baseado no pH e déficit de base</td>
+                    <td>Monitorar equilíbrio eletrolítico</td>
+                </tr>
+                <tr>
+                    <td>Ácido fólico</td>
+                    <td>Aumenta metabolismo do formato</td>
+                    <td>50mg IV a cada 4 horas</td>
+                    <td>Adjuvante ao tratamento principal</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="imagens">
+        <h2>Imagens</h2>
+        
+        <div class="image-gallery">
+            <img src="https://zattisaude.com.br/wp-content/uploads/2025/10/eafab8d9-414c-485f-be66-d04a998312e3.jpg" alt="Sinal de aviso sobre metanol">
+            <img src="https://i.metroimg.com/snoRtQAjlFGAmLT3gs2lwgBudLihlHpE3QaT2oQyXNs/w:1200/q:85/f:webp/plain/2025/09/29120804/Metanol-em-bebida-apos-mortes-ministerio-faz-alerta-a-hospitais.jpg" alt="Garrafa de bebida adulterada">
+            <img src="https://previews.123rf.com/images/logos2012/logos20121608/logos2012160800012/62474057-methanol-molecule-structural-chemical-formula-and-model-2d-and-3d-vector-illustration-isolated.jpg" alt="Estrutura química do metanol">
+            <img src="https://thumbs.dreamstime.com/b/estrutura-qu%C3%ADmica-da-mol%C3%A9cula-de-etanol-e-%C3%A1lcool-et%C3%ADlico-f%C3%B3rmula-esquel%C3%A9tica-ilustra%C3%A7%C3%A3o-vetorial-244372366.jpg" alt="Estrutura química do etanol">
+            <img src="https://i.redd.it/macallan-arrived-with-a-broken-seal-v0-vuocm74oqcme1.jpg?width=4032&format=pjpg&auto=webp&s=ee27b9de1a700b9265ad2bacd29ad93875e7aabd" alt="Lacre de garrafa rompido">
+            <img src="https://tvtnews.com.br/wp-content/uploads/2025/10/vigilancia-metanol-1024x576.jpg" alt="Serviços de emergência médica">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBgqlqSzZs2G-ydh59unQ7VFoXA8D_LPdsMA&s" alt="Simulação de visão turva">
+            <img src="https://cdn-imgs.s3.sa-east-1.amazonaws.com/wp-content/uploads/2025/10/imagem_2025-10-12_191141662-860x570.png" alt="Análise de amostras em laboratório">
+            <img src="https://cdn.awsli.com.br/600x450/2103/2103292/produto/136023023/c449c02250.jpg" alt="Sinal de proibição">
+            <img src="https://media.licdn.com/dms/image/v2/D4D22AQFzT3xVZXnD2w/feedshare-shrink_800/B4DZmvBZPLJEAg-/0/1759578003580?e=2147483647&v=beta&t=Gwk4rBiAR56PaMnVFeidDAZVhk4MBzErDKb6S4IRccY" alt="Infográfico sobre perigos">
+        </div>
+    </section>
+
+    <section id="videos">
+        <h2>Vídeos Informativos</h2>
+
+        <div class="video-container">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/xsX8HuqyJJ0" title="Intoxicação Por Metanol" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="video-container">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/Eh2Bbh8H-kM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="video-container">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/0VQ1XPSauhU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="video-container">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/t7LOvyNRIsI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="video-container">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/EGQnp8GwRRM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+    </section>
+
+    <section id="formularios">
+        <h2>Formulários</h2>
+        
+        <h3>Formulário de Denúncia de Bebidas Suspeitas</h3>
+        <form id="denuncia">
+            <div>
+                <label for="local">Local da compra:</label>
+                <input type="text" id="local" name="local" required>
+            </div>
+            <div>
+                <label for="bebida">Tipo de bebida:</label>
+                <select id="bebida" name="bebida" required>
+                    <option value="">Selecione uma opção</option>
+                    <option value="cachaca">Cachaça</option>
+                    <option value="vodka">Vodka</option>
+                    <option value="whisky">Whisky</option>
+                    <option value="gin">Gin</option>
+                    <option value="rum">Rum</option>
+                    <option value="uisque">Uísque</option>
+                    <option value="outro">Outro</option>
+                </select>
+            </div>
+            <div>
+                <label for="marca">Marca (se conhecida):</label>
+                <input type="text" id="marca" name="marca">
+            </div>
+            <div>
+                <label for="descricao">Descrição da suspeita:</label>
+                <textarea id="descricao" name="descricao" rows="4" required></textarea>
+            </div>
+            <div>
+                <label for="contato">Seu contato (opcional):</label>
+                <input type="email" id="contato" name="contato">
+            </div>
+            <button type="submit">Enviar Denúncia</button>
+        </form>
+        
+        <h3>Formulário para Relato de Caso de Intoxicação</h3>
+        <form id="relato">
+            <div>
+                <label for="data">Data da intoxicação:</label>
+                <input type="date" id="data" name="data" required>
+            </div>
+            <div>
+                <label for="sintomas">Sintomas apresentados:</label>
+                <textarea id="sintomas" name="sintomas" rows="4" required></textarea>
+            </div>
+            <div>
+                <label for="bebida_consumida">Bebida consumida:</label>
+                <input type="text" id="bebida_consumida" name="bebida_consumida" required>
+            </div>
+            <div>
+                <label for="local_compra">Local de compra da bebida:</label>
+                <input type="text" id="local_compra" name="local_compra" required>
+            </div>
+            <div>
+                <label for="tratamento">Tratamento recebido:</label>
+                <textarea id="tratamento" name="tratamento" rows="4"></textarea>
+            </div>
+            <button type="submit">Enviar Relato</button>
+        </form>
+        
+        <h3>Formulário de Inscrição para Campanha de Conscientização</h3>
+        <form id="inscricao">
+            <div>
+                <label for="nome">Nome completo:</label>
+                <input type="text" id="nome" name="nome" required>
+            </div>
+            <div>
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div>
+                <label for="profissao">Profissão:</label>
+                <input type="text" id="profissao" name="profissao" required>
+            </div>
+            <div>
+                <label for="area">Área de interesse:</label>
+                <select id="area" name="area" required>
+                    <option value="">Selecione uma opção</option>
+                    <option value="educacao">Educação e conscientização</option>
+                    <option value="saude">Saúde e tratamento</option>
+                    <option value="fiscalizacao">Fiscalização e controle</option>
+                    <option value="pesquisa">Pesquisa científica</option>
+                </select>
+            </div>
+            <div>
+                <label for="mensagem">Como deseja contribuir:</label>
+                <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+            </div>
+            <button type="submit">Inscrever-se</button>
+        </form>
+    </section>
+
+    <footer>
+        <p><strong>Atenção:</strong> Esta página tem fins educativos. Em caso de suspeita de intoxicação por metanol, procure atendimento médico imediatamente.</p>
+        <p><u><strong>Lembre-se:</strong></u> Consumo consciente e responsável de bebidas alcoólicas salva vidas.</p>
+    </footer>
+</body>
+</html>

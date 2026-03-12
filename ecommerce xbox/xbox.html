@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xbox Game Pass </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="#" class="brand-text">
+            <img src="https://logodix.com/logo/1069295.png" alt="Microsoft" class="img-ms">
+            <div class="separator"></div>
+            <img src="https://freepnglogo.com/images/all_img/1716828776xbox-logo-white-png.png" alt="Xbox" class="img-xbox">
+        </a>
+        <nav>
+            <ul>
+                <li><a href="#favoritos">Game Pass</a></li>
+                <li><a href="#jogos">Jogos</a></li>
+                <li><a href="#planos" class="btn-nav-cta">ASSINE O GAME PASS</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title-main">XBOX GAME PASS</h1>
+            <div class="hero-line"></div>
+            <p>Jogue Call of Duty®: Black Ops 7 no primeiro dia com o Xbox Game Pass Ultimate e o PC Game Pass.</p>
+            <a href="#planos" class="btn-primary">ASSINAR O GAME PASS</a>
+        </div>
+    </section>
+
+    <section class="features-bar">
+        <div class="features-container">
+            <div class="feature-item">
+                <svg class="feature-icon" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="9" y="3" width="12" height="14" rx="1.5" stroke="currentColor"></rect>
+                    <rect x="6" y="6" width="12" height="14" rx="1.5" stroke="currentColor" fill="#151515"></rect>
+                    <rect x="3" y="9" width="12" height="14" rx="1.5" stroke="currentColor" fill="#151515"></rect>
+                    <path d="M5 16a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2v-2a1 1 0 0 0-1-1h-6a1 1 0 0 0-1 1v2z" fill="none" stroke="currentColor" stroke-width="1"></path>
+                </svg>
+                <h3>Jogue centenas de jogos</h3>
+                <p>Acesse uma biblioteca com cada vez mais jogos para console e PC, com novos jogos adicionados todo mês.</p>
+            </div>
+            <div class="feature-item">
+                <svg class="feature-icon" viewBox="0 0 24 24">
+                    <rect x="2" y="4" width="16" height="11" rx="1" stroke="currentColor" stroke-width="2"></rect>
+                    <path d="M1 18h18v1H1z" fill="currentColor"></path>
+                    <rect x="16" y="9" width="6" height="10" rx="1" fill="#151515" stroke="currentColor" stroke-width="2"></rect>
+                </svg>
+                <h3>Jogue nos seus dispositivos</h3>
+                <p>Jogue no console Xbox, no PC e em outros dispositivos com o Cloud Gaming.</p>
+            </div>
+            <div class="feature-item">
+                <svg class="feature-icon" viewBox="0 0 24 24">
+                    <circle cx="12" cy="15" r="5" stroke="currentColor" stroke-width="2"></circle>
+                    <path d="M8.5 11.5L5 4h14l-3.5 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+                <h3>Aproveite benefícios e recompensas</h3>
+                <p>Obtenha benefícios no jogo, modo multijogador online no console, descontos exclusivos e mais recompensas.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="favorites-section" id="favoritos">
+        <h2 class="fav-header-title">Encontre seu próximo favorito</h2>
+        <p class="fav-header-subtitle">
+            Explore centenas de jogos de todos os gêneros.<br>
+            Com novos jogos adicionados o tempo inteiro, sempre há algo novo para jogar.
+        </p>
+
+        <input type="radio" id="radio-recent" name="fav-drawer">
+        <input type="radio" id="radio-popular" name="fav-drawer">
+        <input type="radio" id="radio-legendary" name="fav-drawer">
+        <input type="radio" id="radio-reset" name="fav-drawer" checked>
+
+        <div class="categories-grid">
+            
+            <div class="category-card-wrapper card-recent" style="background-image: url('https://cms-assets.xboxservices.com/assets/bb/ba/bbbad33c-8161-4f72-9fcb-90af3b8710a8.jpg?n=XGP-PMP_Card-Modal-0_Outer-Worlds-2_693x800.jpg');">
+                <label for="radio-recent" class="trigger-label"></label>
+                <label for="radio-reset" class="reset-label"></label>
+                <div class="cat-overlay">
+                    <div class="cat-title">Adicionados<br>recentemente</div>
+                    <div class="plus-btn">+</div>
+                </div>
+            </div>
+
+            <div class="category-card-wrapper card-popular" style="background-image: url('https://cms-assets.xboxservices.com/assets/03/f3/03f309c7-c7f8-4c58-bbc8-358e5334a407.jpg?n=XGP-PMP_Card-Modal-0_CoD-BlOps-7_693x800.jpg');">
+                <label for="radio-popular" class="trigger-label"></label>
+                <label for="radio-reset" class="reset-label"></label>
+                <div class="cat-overlay">
+                    <div class="cat-title">Mais<br>populares</div>
+                    <div class="plus-btn">+</div>
+                </div>
+            </div>
+
+            <div class="category-card-wrapper card-legendary" style="background-image: url('https://cms-assets.xboxservices.com/assets/f6/97/f697e7e1-0132-48ff-b6a1-e0e0a4890b65.jpg?n=XGP-PMP_Card-Modal-0_Halo-chief1_693x800.jpg');">
+                <label for="radio-legendary" class="trigger-label"></label>
+                <label for="radio-reset" class="reset-label"></label>
+                <div class="cat-overlay">
+                    <div class="cat-title">Franquias<br>lendárias</div>
+                    <div class="plus-btn">+</div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="drawer-container-wrapper">
+            
+            <div class="specific-drawer drawer-recent">
+                <div class="drawer-content-pad">
+                    <div class="mini-grid-5">
+                        <a href="https://www.xbox.com/pt-br/games/store/banishers-ghosts-of-new-eden/9nkfs43dlffl" class="mini-card">
+                            <img src="https://store-images.s-microsoft.com/image/apps.37841.13657630976058747.9ef5e6b7-85d8-4766-8d40-394c59f5ad8f.fdc9e117-c9db-4f9e-8394-06693e430745" alt="Banishers">
+                            <h4>Banishers: Ghosts of New Eden </h4>
+                        </a>
+                        <a href="https://www.xbox.com/pt-br/games/store/call-of-duty-black-ops-7-pacote-multigera%C3%A7%C3%A3o/9plbm5790l94" class="mini-card">
+                            <img src="https://store-images.s-microsoft.com/image/apps.54306.14316447222402733.7ce700b1-c1f1-4c72-a33b-ea4a18861dcb.1dd5c821-6d00-42ea-a890-8edab2f71e2c" alt="BO7">
+                            <h4>Call of Duty: Black Ops 7 - Cross-Gen Bundle</h4>
+                        </a>
+                        <a href="https://www.xbox.com/pt-br/games/store/total-chaos/9phtx5qz035t" class="mini-card">
+                            <img src="https://store-images.s-microsoft.com/image/apps.28442.14224411830682092.a75ca261-09af-4d3c-9aa3-170861aaf880.9b048914-2a7a-4761-92ad-b34030a60d61" alt="Total Chaos">
+                            <h4>Total Chaos</h4>
+                        </a>
+                        <a href="https://www.xbox.com/pt-br/games/store/the-crew-motorfest/9nns41p5j1c7" class="mini-card">
+                            <img src="https://store-images.s-microsoft.com/image/apps.54289.14417469726522832.9e08deb3-3374-441f-823d-984b36f6485c.334387be-42cf-4878-abd8-e8024faa0dc5" alt="The Crew">
+                            <h4>The Crew Motorfest</h4>
+                        </a>
+                        <a href="https://www.xbox.com/pt-br/games/store/winter-burrow/9nd3httq0gkb" class="mini-card">
+                            <img src="https://store-images.s-microsoft.com/image/apps.17059.13551922362408999.6a1ab142-ad0f-4a13-b0ba-9fcbb7182271.7ccb83f6-23a8-4dc2-af72-26b158ad9746" alt="Winter Burrow">
+                            <h4>Winter Burrow</h4>
+                        </a>
+                        <a href="https://www.xbox.com/pt-br/games/store/relic-hunters-legend/9p81k2c8rbf4" class="mini-card">
+                            <img src="https://store-images.s-microsoft.com/image/apps.37208.14097016447581693.ee94877f-b509-44d9-abed-33614d4bfc2b.bc2320d7-e0dd-4e46-91d9-33b920008b14" alt="Relic Hunter">
+                            <h4>Relic Hunters Legend</h4>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="specific-drawer drawer-popular">
+                <div class="drawer-content-pad">
+                    <div class="mini-grid-5">
+                        <a href="https://www.xbox.com/pt-br/games/store/call-of-duty-black-ops-7-pacote-multigera%C3%A7%C3%A3o/9plbm5790l94" class="mini-card">
+                            <img src="https://store-images.s-microsoft.com/image/apps.54306.14316447222402733.7ce700b1-c1f1-4c72-a33b-ea4a18861dcb.1dd5c821-6d00-42ea-a890-8edab2f71e2c" alt="BO7">
+                            <h4>Call of Duty: Black Ops 7 - Cross-Gen Bundle</h4>
+                        </a>
+                        <a href="https://www.xbox.com/pt-br/games/minecraft" class="mini-card">
+                            <img src="https://store-images.s-microsoft.com/image/apps.53095.13850085746326678.06e2dc5c-7997-46e9-a8e6-0e48b57cb13b.419e3c9d-9dd3-4a28-a9f3-a12350215871" alt="Minecraft">
+                            <h4>Minecraft</h4>
+                        </a>
+                        <a href="https://www.xbox.com/pt-br/games/store/grand-theft-auto-v-xbox-series-x-s/9nxmbtb02zsf" class="mini-card">
+                            <img src="https://store-images.s-microsoft.com/image/apps.25111.14171925115759792.46ff70c5-7760-41a8-9ced-d2de5ae78f17.a595ad6c-5ee2-4d5f-96ed-96c2c62c46e0" alt="GTA V">
+                            <h4>Grand Theft Auto V (Xbox Series X|S)</h4>
+                        </a>
+                        <a href="https://www.xbox.com/pt-br/games/store/forza-horizon-5-edi%C3%A7%C3%A3o-padr%C3%A3o/9nkx70bbcdrn" class="mini-card">
+                            <img src="https://store-images.s-microsoft.com/image/apps.49800.13718773309227929.bebdcc0e-1ed5-4778-8732-f4ef65a2f445.9ac09d39-064d-466c-81ca-2f1b6f0b95c5" alt="Forza Horizon 5">
+                            <h4>Forza Horizon 5 Standard Edition</h4>
+                        </a>
+                        <a href="https://www.xbox.com/pt-br/games/store/tom-clancys-rainbow-six-siege-x-elite-edition/9pb3rhwxb9mr" class="mini-card">
+                            <img src="https://store-images.s-microsoft.com/image/apps.44122.14565510134580138.cd1f843b-f818-4eca-804b-25910216af5d.bd85b4c0-6142-4948-88ba-310aa6854a6d" alt="R6X">
+                            <h4>Tom Clancy's Rainbow Six Siege X - Elite Edition</h4>
+                        </a>
+                        <a href="https://www.xbox.com/pt-br/games/store/overwatch-2/c1c4dzjpbc2v" class="mini-card">
+                            <img src="https://store-images.s-microsoft.com/image/apps.33740.64800374430761253.861d9a0f-30f7-478e-a463-f8d1a05f0807.894b6cbf-e67d-4c0f-93e7-a17136cd6b45" alt="Overwatch 2">
+                            <h4>Overwatch 2</h4>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="specific-drawer drawer-legendary">
+                <div class="drawer-content-pad">
+                    <div class="mini-grid-5">
+                        <a href="https://www.xbox.com/pt-BR/games/store/halo-the-master-chief-collection/9MT8PTGVHX2P/0010" class="mini-card">
+                            <img src="https://store-images.s-microsoft.com/image/apps.13367.14415742612829493.1297136a-f273-41f1-947f-59044c848c55.5b67a38e-b742-4dce-a884-4e2878d50c54" alt="Halo MCC">
+                            <h4>Halo: The Master Chief Collection</h4>
+                        </a>
+                        <a href="https://www.xbox.com/pt-br/games/store/fallout-new-vegas-ultimate-edition/9mzr11jrf7bx" class="mini-card">
+                            <img src="https://store-images.s-microsoft.com/image/apps.17824.13869736752294987.ca050464-c72a-476d-941d-c1c814c4213d.22193914-bba5-45a2-a8ab-f772df16337d" alt="Fallout New Vegas">
+                            <h4>Fallout: New Vegas Ultimate Edition</h4>
+                        </a>
+                        <a href="https://www.xbox.com/pt-br/games/store/grand-theft-auto-v-xbox-series-x-s/9nxmbtb02zsf" class="mini-card">
+                            <img src="https://store-images.s-microsoft.com/image/apps.25111.14171925115759792.46ff70c5-7760-41a8-9ced-d2de5ae78f17.a595ad6c-5ee2-4d5f-96ed-96c2c62c46e0" alt="GTA V">
+                            <h4>Grand Theft Auto V (Xbox Series X|S)</h4>
+                        </a>
+                        <a href="https://www.xbox.com/pt-br/games/store/the-elder-scrolls-iv-oblivion-remastered/9nqr437k7pqh" class="mini-card">
+                            <img src="https://store-images.s-microsoft.com/image/apps.54508.13768907753672648.dcd706bb-ce91-4b3f-9525-10b1d4af8423.ad8946cd-a4cb-4ea2-bbf7-a05b1a4f4126" alt="TES IV: Oblivion">
+                            <h4>The Elder Scrolls IV: Oblivion Remastered</h4>
+                        </a>
+                        <a href="https://www.xbox.com/pt-BR/games/store/call-of-duty/9N201KQXS5BM/0010" class="mini-card">
+                            <img src="https://store-images.s-microsoft.com/image/apps.42015.13966330883349940.e8d96f51-63dc-4377-8441-88d85afdd80a.d84cbd17-ae03-4537-8641-8c33c308de78" alt="COD">
+                            <h4>Call of Duty</h4>
+                        </a>
+                        <a href="https://www.xbox.com/pt-br/games/store/assassins-creed-odyssey/9pmb5879j2fw" class="mini-card">
+                            <img src="https://store-images.s-microsoft.com/image/apps.51903.71972716530068101.ccdcadf1-1d2a-49f2-9c37-0b0a27e5a53c.08e06d2d-1104-4c80-b879-91facf8348d5" alt="AC Odyssey">
+                            <h4>Assassin's Creed Odyssey</h4>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="day-one-section">
+        <div class="day-one-container">
+            <h2 class="day-one-title">Jogue no primeiro dia</h2>
+            <p class="day-one-desc">
+                Assinantes do Game Pass Ultimate e PC podem jogar novos jogos, incluindo os publicados pelo Xbox e de terceiros, no dia em que forem lançados. Novos jogos publicados pelo Xbox entram no catálogo do Premium em até 12 meses após o lançamento.<sup>
+            </p>
+
+            <input type="checkbox" id="toggle-dayone">
+
+            <label for="toggle-dayone" class="day-one-trigger">
+                EXPLORE JOGOS NO DIA DO LANÇAMENTO <span class="arrow">❯</span>
+            </label>
+
+            <div class="day-one-drawer">
+                <div class="mini-grid-5">
+                    
+                    <a href="https://www.xbox.com/pt-BR/games/store/tanuki-pons-summer/9NRBW3FJSJWT" target="_blank" class="mini-card">
+                        <img src="https://store-images.s-microsoft.com/image/apps.43608.14390224744653316.906a1f69-4eea-4bb2-803c-7d69c356d8e4.9c95b936-8869-4067-8f90-224077998dbc?q=90&w=177&h=265" alt="TANUKI">
+                        <h4>TANUKI: Pon's Summer</h4>
+                    </a>
+
+                    <a href="https://www.xbox.com/pt-BR/games/store/fable/9PMN4DGRT1LN" target="_blank" class="mini-card">
+                        <img src="https://store-images.s-microsoft.com/image/apps.13242.14290525987645563.eeaf40b2-d192-40d0-83cd-be1423be489e.53462220-f1ab-4c22-997f-689bda144142?q=90&w=177&h=265" alt="Fable">
+                        <h4>Fable</h4>
+                    </a>
+
+                    <a href="https://www.xbox.com/pt-BR/games/store/high-on-life-2/9NF6XPSBTTGB" target="_blank" class="mini-card">
+                        <img src="https://store-images.s-microsoft.com/image/apps.24508.13600359535610445.83a29ac7-f121-4e17-8768-bd1631b536e6.f02f14c4-46aa-493a-aa6b-e1b28399f5ef?q=90&w=177&h=265" alt="High on Life 2">
+                        <h4>High on Life 2</h4>
+                    </a>
+                    
+                    <a href="https://www.xbox.com/pt-BR/games/store/resonance-a-plague-tale-legacy/9ppbncxp0096" target="_blank" class="mini-card">
+                        <img src="https://store-images.s-microsoft.com/image/apps.16194.14332070469741251.4418628f-f54e-4626-a25b-96cbd517dd32.70952f31-609b-4ca9-8fcd-e79a7127d6d4?q=90&w=177&h=265" alt="Resonance">
+                        <h4>Resonance: A Plague Tale Legacy</h4>
+                    </a>
+
+                    <a href="https://www.xbox.com/pt-BR/games/store/super-meat-boy-3d/9nj67tqq51z0" target="_blank" class="mini-card">
+                        <img src="https://store-images.s-microsoft.com/image/apps.45499.13682468967165125.f6cc8af7-98b7-44e0-b9cb-cf7be3ecd662.04945db8-f776-4bce-aaa1-1d4b163639dd?q=90&w=177&h=265" alt="Super Meat Boy">
+                        <h4>Super Meat Boy 3D</h4>
+                    </a>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="games-section" id="jogos">
+        <h2 class="section-title">Destaques do Catálogo</h2>
+        <div class="grid">
+            
+            <div class="card">
+                <a href="https://www.xbox.com/pt-br/games/store/call-of-duty-black-ops-7-pacote-multigera%C3%A7%C3%A3o/9plbm5790l94" target="_blank" class="card-link">
+                    <div class="card-img">
+                        <img src="https://store-images.s-microsoft.com/image/apps.47692.14316447222402733.7ce700b1-c1f1-4c72-a33b-ea4a18861dcb.c5e62cef-a446-472a-bc84-d21758fec2e9?w=272" alt="BO7">
+                    </div>
+                </a>
+                <div class="card-content">
+                    <h3>Call of Duty: Black Ops 7</h3>
+                    <span class="tag">FPS / Ação</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <a href="https://www.xbox.com/pt-br/games/store/hogwarts-legacy/9mt5nj5w7b8z" target="_blank" class="card-link">
+                    <div class="card-img">
+                        <img src="https://store-images.s-microsoft.com/image/apps.6642.13814785456466922.0fef76f8-710d-4aca-b42f-c45e536f8d2b.012a86fe-8506-4e46-8e5a-1ec47e011f62?w=272"
+                             alt="Hogwarts Legacy"
+                             style="object-position: center 25%;">
+                    </div>
+                </a>
+                <div class="card-content">
+                    <h3>Hogwarts Legacy</h3>
+                    <span class="tag">RPG / Ação e Aventura</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <a href="https://www.xbox.com/pt-br/games/store/clair-obscur-expedition-33/9ppt8k6gqhrz" target="_blank" class="card-link">
+                    <div class="card-img">
+                        <img src="https://store-images.s-microsoft.com/image/apps.55260.14322280443288156.27788484-2760-47f7-be0d-dd693682e016.c7b2322a-d6b0-4051-a58b-d0b11aa37b20?w=272"
+                             alt="Expedition 33"
+                             style="object-position: center 10%;">
+                    </div>
+                </a>
+                <div class="card-content">
+                    <h3>Clair Obscur: Expedition 33</h3>
+                    <span class="tag">RPG / Ação e Aventura</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <a href="https://www.xbox.com/pt-br/games/store/the-outer-worlds-2/9p8rmkxrml7d" target="_blank" class="card-link">
+                    <div class="card-img">
+                        <img src="https://store-images.s-microsoft.com/image/apps.1625.14086924108488409.5098cc78-dcb3-4bc1-858f-48fa36bb7026.82fc166e-9b79-4523-90d9-560ddb388864?w=272" alt="The Outer Worlds 2">
+                    </div>
+                </a>
+                <div class="card-content">
+                    <h3>The Outer Worlds 2 </h3>
+                    <span class="tag">RPG</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <a href="https://www.xbox.com/pt-br/games/store/stardew-valley/c3d891z6tnqm" target="_blank" class="card-link">
+                    <div class="card-img">
+                        <img src="https://store-images.s-microsoft.com/image/apps.51447.13838479673159593.08fca22c-85fe-467d-8f34-cca2715208c0.8a757252-51c8-488e-8a07-044e835983b2?w=272"
+                             alt="Stardew Valley"
+                             style="object-position: center 100%;">
+                    </div>
+                </a>
+                <div class="card-content">
+                    <h3>Stardew Valley</h3>
+                    <span class="tag">RPG / Simulação / Estratégia</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <a href="https://www.xbox.com/pt-br/games/minecraft" target="_blank" class="card-link">
+                    <div class="card-img">
+                        <img src="https://store-images.s-microsoft.com/image/apps.53095.13850085746326678.06e2dc5c-7997-46e9-a8e6-0e48b57cb13b.419e3c9d-9dd3-4a28-a9f3-a12350215871?w=272"
+                             alt="Minecraft"
+                             style="object-position: center 15%;">
+                    </div>
+                </a>
+                <div class="card-content">
+                    <h3>Minecraft</h3>
+                    <span class="tag">Ação e Aventura / Famílias e Crianças</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <a href="https://www.xbox.com/pt-br/games/store/hollow-knight-silksong/9n116v0599hb" target="_blank" class="card-link">
+                    <div class="card-img">
+                        <img src="https://store-images.s-microsoft.com/image/apps.21346.13915115277924383.ab2daab8-cb71-4e1a-ad73-9e4a3e87c3f3.508fc374-c9ac-44bf-b71a-9d4b29515e2f?w=272" alt="Silksong">
+                    </div>
+                </a>
+                <div class="card-content">
+                    <h3>Hollow Knight: Silksong</h3>
+                    <span class="tag">Ação e Aventura / Plataforma</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <a href="https://www.xbox.com/pt-br/games/store/dead-by-daylight/c0n22p73qz60" target="_blank" class="card-link">
+                    <div class="card-img">
+                        <img src="https://store-images.s-microsoft.com/image/apps.16719.13756572830160292.a0be61ed-4aae-47f9-8a44-c8be54b53f15.917800ae-51f5-48b3-aa38-cb498fde9b40?w=272" alt="Dead by Daylight">
+                    </div>
+                </a>
+                <div class="card-content">
+                    <h3>Dead by Daylight</h3>
+                    <span class="tag">Ação e Aventura / Outros</span>
+                </div>
+            </div>
+
+             <div class="card">
+                <a href="https://www.xbox.com/pt-BR/games/store/winter-burrow/9ND3HTTQ0GKB/0010/9QLZS86CHNRX" target="_blank" class="card-link">
+                    <div class="card-img">
+                        <img src="https://store-images.s-microsoft.com/image/apps.17059.13551922362408999.6a1ab142-ad0f-4a13-b0ba-9fcbb7182271.7ccb83f6-23a8-4dc2-af72-26b158ad9746" 
+                             alt="Winter Burrow"
+                             style="object-position: center 5%;">
+                    </div>
+                </a>
+                <div class="card-content">
+                    <h3>Winter Burrow</h3>
+                    <span class="tag">Simulação / Outros / Ação e Aventura</span>
+                </div>
+            </div>
+
+             <div class="card">
+                <a href="https://www.xbox.com/pt-BR/games/store/doom-the-dark-ages/9PH9X0760B0T/0010/B3M5TFR45ZMQ" target="_blank" class="card-link">
+                    <div class="card-img">
+                        <img src="https://store-images.s-microsoft.com/image/apps.47432.14239344665439398.f72b7e9e-0a95-4e76-b1e3-8989c4d70e2e.c8545c7d-a8d3-4853-b09f-25a680a145ad" 
+                             alt="DOOM: The Dark Ages"
+                             style="object-position: center 20%;">
+                    </div>
+                </a>
+                <div class="card-content">
+                    <h3>DOOM: The Dark Ages</h3>
+                    <span class="tag">Jogos de tiros</span>
+                </div>
+            </div>
+
+             <div class="card">
+                <a href="https://www.xbox.com/pt-BR/games/store/palworld-game-preview/9NKV34XDW014/0010/9ZSC1SCBHC3Q" target="_blank" class="card-link">
+                    <div class="card-img">
+                        <img src="https://store-images.s-microsoft.com/image/apps.64417.13654268679289325.5cd9109c-5095-44b3-a4a2-0bbf822058b7.1de96e50-2a63-45da-9bab-79c274ee362d" 
+                             alt="Palworld"
+                             style="object-position: center 6%;">
+                    </div>
+                </a>
+                <div class="card-content">
+                    <h3>Palworld (Game Preview)</h3>
+                    <span class="tag">Ação e Aventura / RPG</span>
+                </div>
+            </div>
+
+             <div class="card">
+                <a href="https://www.xbox.com/pt-BR/games/store/pigeon-simulator/9NRHQLZX3900/0010/B1Z931RSJ8BK" target="_blank" class="card-link">
+                    <div class="card-img">
+                        <img src="https://store-images.s-microsoft.com/image/apps.63629.14382953481681867.8b1ccf01-d587-4b7f-afbc-ee46cb87b3d4.69ed27fb-c1a2-4c19-a803-a9f289039e26" 
+                             alt="Pigeon Simulator"
+                             style="object-position: center 5%;">
+                    </div>
+                </a>
+                <div class="card-content">
+                    <h3>Pigeon Simulator</h3>
+                    <span class="tag">Ação e Aventura / Simulação / Família e Crianças</span>
+                </div>
+            </div>   
+        </div>
+    </section>
+
+    <section class="pricing" id="planos">
+        <h2 class="section-title">Escolha o plano certo para você</h2>
+        
+        <p class="section-subtitle">
+            Jogue os títulos que você quiser em qualquer tela. Obtenha mais benefícios. Ganhe mais recompensas.<br>
+            Cancele a qualquer momento para interromper cobranças futuras.
+        </p>
+
+        <div class="pricing-container">
+            
+            <div class="price-card">
+                <div>
+                    <h3>Essential</h3>
+                    <div class="price">R$ 43,90<small>/mês</small></div>
+                    <a href="#" class="btn-plan">Selecionar</a>
+                </div>
+                <ul class="features">
+                    <li>Mais de 50 jogos no Console Xbox, no PC e em dispositivos compatíveis</li>
+                    <li>Jogue em nuvem, incluindo títulos selecionados que você já tem</li>
+                    <li>Multijogador no console online</li>
+                    <li>Jogue e ganhe até 25.000 pontos do Rewards por ano na Loja com o Rewards</li>
+                    <li>Benefícios para jogos como League of Legends e Call of Duty: Warzone</li>
+                </ul>
+                <p class="terms-text">A assinatura continua automaticamente.<br>Confira os <a href="https://www.xbox.com/pt-BR/legal/subscription-terms" target="_blank">termos.</a></p>
+            </div>
+
+            <div class="price-card">
+                <div>
+                    <h3>Premium</h3>
+                    <div class="price">R$ 59,90<small>/mês</small></div>
+                    <a href="#" class="btn-plan">Selecionar</a>
+                </div>
+                <ul class="features">
+                    <li>Mais de 200 jogos no Console Xbox, no PC e em dispositivos compatíveis</li>
+                    <li>Novos jogos publicados no Xbox entram na biblioteca no prazo de 12 meses após o lançamento</li>
+                    <li>Jogue em nuvem com tempos de espera menores, incluindo títulos selecionados que você já tem</li>
+                    <li>Jogue e ganhe até 50.000 pontos do Rewards por ano na Loja com o Rewards</li>
+                    <li>Benefícios para jogos como League of Legends e Call of Duty: Warzone</li>
+                    <li>Multijogador no console online</li>
+                </ul>
+                <p class="terms-text">A assinatura continua automaticamente.<br>Confira os <a href="https://www.xbox.com/pt-BR/legal/subscription-terms" target="_blank">termos.</a></p>
+            </div>
+                
+            <div class="price-card featured">
+                <div>
+                    <h3>Ultimate</h3> 
+                    <div class="price">R$ 120,00<small>/mês</small></div>
+                    <a href="#" class="btn-plan">Selecionar</a>
+                </div>
+                <ul class="features">
+                    <li>Mais de 400 jogos no Console Xbox, no PC e em dispositivos compatíveis</li>
+                    <li>Novos jogos no lançamento, incluindo jogos novos publicados pelo Xbox e de terceiros</li>
+                    <li>Inclui o Clube Fortnite, EA Play, Ubisoft+ Classics</li>
+                    <li>Faça streaming de jogos com tempos de espera menores, incluindo títulos selecionados que você já tem</li>
+                    <li>Jogue e ganhe até 100.000 pontos do Rewards por ano na Loja com o Rewards</li>
+                    <li>Benefícios para jogos como League of Legends e Call of Duty: Warzone</li>
+                    <li>Multijogador no console online</li>
+                </ul>
+                <p class="terms-text">A assinatura continua automaticamente.<br>Confira os <a href="https://www.xbox.com/pt-BR/legal/subscription-terms" target="_blank">termos.</a></p>
+            </div>
+
+        </div>
+
+        <input type="checkbox" id="toggle-pc">
+
+        <label for="toggle-pc" class="toggle-btn">
+            <span class="text-ver">Ver plano somente para PC</span>
+            <span class="text-ocultar">Ocultar plano somente para PC</span>
+            <span class="arrow">❯</span>
+        </label>
+
+        <div class="pc-plan-wrapper">
+            <div class="pc-card-dark">
+                <div>
+                    <h3>PC</h3>
+                    <div class="price">R$ 69,90<small>/mês</small></div>
+                    <a href="#" class="btn-plan">Selecionar</a>
+                </div>
+                <ul class="features">
+                    <li>Centenas de jogos para PC</li>
+                    <li>Novos jogos no lançamento, incluindo jogos novos publicados pelo Xbox e de terceiros</li>
+                    <li>Jogue e ganhe até 50.000 pontos do Rewards por ano na Loja com o Rewards</li>
+                    <li>Benefícios para jogos como League of Legends e Call of Duty: Warzone</li>
+                    <li>Inclui o EA Play </li>
+                </ul>
+                <p class="terms-text">A assinatura continua automaticamente.<br>Confira os <a href="https://www.xbox.com/pt-BR/legal/subscription-terms" target="_blank">termos.</a></p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Microsoft Corporation. Todos os direitos reservados. Apenas um Protótipo em HTML e CSS.</p>
+    </footer>
+
+</body>
+</html>
